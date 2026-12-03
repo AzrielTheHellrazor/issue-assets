@@ -1,2 +1,3 @@
 # issue-assets
-Public image and screenshot assets for GitHub issues and PRs
+
+Public screenshot and media assets for agent-assisted GitHub issues and pull requests, allowing automated workflows and agents to embed visual proof directly into issues and PRs.
